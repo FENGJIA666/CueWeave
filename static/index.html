@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ea">
+  <title>CueWeave · The calling desk</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#desk">Skip to the calling desk</a>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="brand" href="#desk"><span class="brand-mark" aria-hidden="true">W</span><span>CueWeave</span></a>
+    <nav aria-label="Promptbook"><a href="#cues">Cue sheet</a><a href="#traces">Query log</a><a href="#handoff">Handoff <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
+  <main class="wrap" id="desk">
+    <div class="titlebar"><div><div class="over wine"><span class="rule"></span> Stage management · Cover desk</div><h1 id="show">The calling desk</h1></div>
+      <div class="callout" id="absence" hidden><span class="over">Cast called out</span><strong id="absent-name"></strong><span class="role-line" id="absent-role"></span></div>
+    </div>
+    <div id="load" role="status">Opening the promptbook…</div>
+    <div id="app" hidden>
+      <div class="desk-grid">
+        <section class="plot" aria-labelledby="plot-title">
+          <div class="plot-head"><div class="over"><span class="plot-dot"></span> Relate graph</div><h2 id="plot-title">The cue plot</h2></div>
+          <div class="plot-network" id="graph" role="img" aria-label="Recommended cover, role and linked cues">
+            <canvas aria-hidden="true" id="wires"></canvas>
+            <div class="plot-col cover-col"><div class="plot-k">Cover</div><div class="plot-node actor-node" id="g-cover"></div></div>
+            <div class="plot-col role-col"><div class="plot-k">Role</div><div class="plot-node role-node" id="g-role"></div></div>
+            <div class="plot-col cue-col"><div class="plot-k">Called cues</div><div id="g-cues"></div></div>
+          </div>
+          <div class="cue-cross"><div class="cross-path"><strong id="g-booth"></strong><span class="edge-label">assigned to →</span><strong id="g-duty"></strong></div><p id="g-overlap"></p></div>
+          <div class="plot-foot"><span class="plot-key"><i></i> Casting relationship</span><span id="plot-count"></span></div>
+        </section>
+        <section class="decision" aria-labelledby="decision-title">
+          <div class="decision-top"><span class="over wine" id="decision-title">Recommended cover</span><span class="rank" id="rank"></span></div>
+          <h2 id="cover" aria-live="polite"></h2>
+          <p id="reason" class="decision-reason"></p>
+          <div class="booth" id="booth"><div class="booth-head"><span class="over">Booth assignment</span><span class="time" id="duty-time"></span></div>
+            <div class="duty-line"><strong id="duty-name"></strong><span aria-hidden="true">→</span><strong id="operator"></strong></div>
+            <button id="transfer" class="transfer" type="button"></button>
+            <details class="adjust" id="adjust"><summary>Adjust duty time</summary>
+              <form id="time-form"><label for="duty-start">Duty starts</label>
+                <div class="time-controls"><input id="duty-start" name="dutyStart" type="time" required step="60"><button type="submit" id="apply-time">Apply time</button><button id="reset-time" type="button">Restore original</button></div>
+                <p id="time-feedback" role="status"></p>
+              </form>
+            </details><p id="plan-feedback" role="status"></p>
+          </div>
+        </section>
+      </div>
+      <div class="secondary-grid">
+        <section id="cues" class="cues" aria-labelledby="cues-title"><div class="section-head"><div class="over wine">Promptbook</div><h2 id="cues-title">Cue sheet</h2></div>
+          <table><caption class="sr-only">Affected cues in performance order</caption><thead><tr><th>Cue</th><th>Performance time</th><th>Location</th></tr></thead><tbody id="cue-rows"></tbody></table>
+        </section>
+        <section class="covers" aria-labelledby="covers-title"><div class="section-head"><div class="over wine">Casting order</div><h2 id="covers-title">Cover checks</h2></div><div id="candidates"></div></section>
+      </div>
+      <details id="traces"><summary><span><span class="over wine">Connected evidence</span><strong>Relate query log</strong></span><span class="toggle-icon" aria-hidden="true">+</span></summary><div id="query-list"></div></details>
+      <section id="handoff" class="handoff" aria-labelledby="handoff-title">
+        <div class="handoff-head"><div><div class="over">For the booth</div><h2 id="handoff-title">Performance handoff</h2></div>
+          <div class="actions"><button id="copy" type="button">Copy handoff</button><button id="print" type="button">Print sheet</button></div>
+        </div><p id="handoff-summary"></p><div id="handoff-lines"></div>
+      </section>
+    </div><p class="sr-only" id="announce" role="status"></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Follow one backstage handoff through CueWeave's Relate graph in this one-minute demonstration.">
+  <title>CueWeave · Watch the demo</title>
+  <style>
+    :root { color-scheme: light; background: #f8f5ed; color: #29281f; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 2.5rem, 62rem); margin: clamp(1.4rem, 4vw, 3.5rem) auto; }
+    h1 { font: 600 clamp(2.5rem, 7vw, 4.7rem)/1.05 Georgia, serif; margin: 0 0 .6rem; }
+    p { line-height: 1.55; }
+    .lead { margin: 0 0 1.5rem; max-width: 49rem; font-size: clamp(1.05rem, 2.3vw, 1.35rem); }
+    video { display: block; width: 100%; aspect-ratio: 16/9; background: #202b25; }
+    nav { display: flex; flex-wrap: wrap; gap: .7rem 1.5rem; padding: 1.2rem 0; }
+    a { color: #77263f; font-weight: 600; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #872d4c; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>CueWeave</h1>
+    <p class="lead">Who takes the lantern when the lead calls out? Follow a one-minute overlap from the first entrance to the final casting call.</p>
+    <video controls playsinline preload="metadata" aria-label="CueWeave demonstration with English narration and onscreen captions">
+      <source src="submission/CueWeave-demo.mp4" type="video/mp4">
+      <a href="submission/CueWeave-demo.mp4">Open the MP4 video</a>
+    </video>
+    <nav aria-label="Project links">
+      <a href="https://github.com/FENGJIA666/CueWeave">Code and setup guide</a>
+      <a href="submission/CueWeave-demo.mp4" download>Download video</a>
+      <a href="submission/CueWeave-captions.srt" download>English captions</a>
+    </nav>
+  </main>
+</body>
+</html>

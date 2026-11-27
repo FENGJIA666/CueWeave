@@ -1,0 +1,17 @@
+{
+  "name": "cueweave",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A theater cover desk powered by a live Relate graph.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/plan.test.mjs"
+  },
+  "dependencies": {
+    "@relate/relate": "1.4.0"
+  }
+}

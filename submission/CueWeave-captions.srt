@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:03,917
+Places, everyone! It's minutes to curtain at The Glass Harbor.
+
+2
+00:00:03,917 --> 00:00:08,833
+Mira Vale, our Lamplighter, has called out. Who takes the stage?
+
+3
+00:00:08,833 --> 00:00:12,333
+Tess Rowan gets the call for all three entrances.
+
+4
+00:00:12,333 --> 00:00:16,333
+Jules Park is first cover. So why is Tess stepping in?
+
+5
+00:00:16,333 --> 00:00:21,417
+Look at Lantern Rise. The Lamplighter is onstage until eight fourteen.
+
+6
+00:00:21,417 --> 00:00:24,667
+Jules is on the thunder sheet at eight thirteen.
+
+7
+00:00:24,667 --> 00:00:27,542
+That single minute puts Tess onstage.
+
+8
+00:00:27,542 --> 00:00:29,625
+Open the Relate query log.
+
+9
+00:00:29,625 --> 00:00:33,208
+Follow Mira to the role, and the role to its cues.
+
+10
+00:00:33,208 --> 00:00:36,583
+Here are the actual rows behind the casting call.
+
+11
+00:00:36,583 --> 00:00:40,000
+Now let's give the thunder sheet to Ivo Reed.
+
+12
+00:00:40,000 --> 00:00:41,917
+Watch the calling desk.
+
+13
+00:00:41,917 --> 00:00:44,125
+Jules Park takes the Lamplighter.
+
+14
+00:00:44,125 --> 00:00:49,917
+Same three cues. One backstage handoff. A different name on the call sheet.
+
+15
+00:00:49,917 --> 00:00:52,833
+I'll copy the updated handoff for the crew.
+
+16
+00:00:52,833 --> 00:00:56,208
+Jules has the entrances. Ivo has the thunder.
+
+17
+00:00:56,208 --> 00:00:59,625
+Stand by for Lantern Rise. Go!
+
