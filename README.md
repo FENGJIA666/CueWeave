@@ -40,6 +40,21 @@ For each request, the [decision engine](engine/plan.mjs) opens a transaction. A 
 
 Explore the [original decision](http://127.0.0.1:43269/api/plan), [booth transfer](http://127.0.0.1:43269/api/plan?booth=ivo) and [retimed cue](http://127.0.0.1:43269/api/plan?booth=jules&dutyStart=20:14) after starting the app. All responses include the exact Cypher statements, bound parameters, returned rows and plain-text handoff. In the transferred response, the mutation row names Jules, Ivo and Thunder Sheet.
 
+## Inspect the saved Relate graph
+
+The [single-file Relate store](data/glass-harbor.rl) contains the original *Glass Harbor* running order. The desk uses an in-memory copy of the show's data for casting experiments. The saved store gives judges a durable starting point they can query directly with the same embedded engine. After `npm ci`, run:
+
+```sh
+node scripts/inspect-store.mjs
+```
+
+The read-only query finds Jules Park on both **Q12 Lantern Rise** (20:12–20:14) and **Thunder Sheet** (20:13–20:15). Supply your own Cypher query to explore the store, or compare every node and directed relationship with the runtime prompt book:
+
+```sh
+node scripts/inspect-store.mjs "MATCH (p:Person)-[c:COVERS]->(r:Role) RETURN p.name AS cover, c.rank AS rank, r.name AS role ORDER BY rank"
+node --test scripts/verify-store.test.mjs
+```
+
 ## Change the prompt book
 
 Copy `engine/show.cypher` to a new file such as `matinee.cypher`. Change **Thunder Sheet** from **20:13–20:15** to **20:14–20:16**, save the file and restart the desk with `CUEWEAVE_SHOW` set to its path. For example, on macOS or Linux:
